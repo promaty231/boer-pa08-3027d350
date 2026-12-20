@@ -1,0 +1,75 @@
+{
+  "case_id": "<copy verbatim from /input/case.json>",
+  "status": "completed | partial | unverifiable | refused",
+  "status_reason": "<concise evidence-grounded summary of run outcome>",
+  "parsing_result": {
+    "document_metadata": {
+      "title": "<extracted title or null>",
+      "authors_and_affiliations": [],
+      "abstract": "<extracted abstract or null>",
+      "page_count": 0,
+      "printed_page_range": "<e.g. 142-144 or null>"
+    },
+    "sections": [
+      {
+        "section_id": "sec_001",
+        "level": 1,
+        "number": "1",
+        "title": "<section title>",
+        "page_start": 1,
+        "page_end": 1,
+        "bbox": [0.0, 0.0, 0.0, 0.0]
+      }
+    ],
+    "tables": [
+      {
+        "table_id": "tbl_001",
+        "label": "Table 1",
+        "caption": "<verbatim caption>",
+        "pages": [2],
+        "is_continuation_merged": false,
+        "markdown": "| Col A | Col B |\n| --- | --- |\n| val1 | val2 |",
+        "html": "<table>...</table>"
+      }
+    ],
+    "formulas": [
+      {
+        "formula_id": "eq_001",
+        "eq_number": "(1)",
+        "page": 1,
+        "bbox": [0.0, 0.0, 0.0, 0.0],
+        "raw_text": "<verbatim text>",
+        "reconstructed_text": "<script-restored text>",
+        "has_garbled_glyphs": false
+      }
+    ],
+    "figures": [],
+    "footnotes": [],
+    "references_count": 0,
+    "task_specific_answers": {}
+  },
+  "sources": [
+    {
+      "file": "<input pdf filename>",
+      "sha256_short": "<16-char hash>",
+      "page": 1,
+      "printed_page": "1",
+      "block_id": "p1_b001",
+      "bbox": [0.0, 0.0, 0.0, 0.0],
+      "evidence_snippet": "<short verbatim quote supporting claim>"
+    }
+  ],
+  "uncertainty": {
+    "has_unresolved_issues": false,
+    "anomalies": [],
+    "unreported_or_unverifiable_items": []
+  },
+  "change_records": [
+    {
+      "step": "pdf_parse_pipeline",
+      "backend": "<selected backend>",
+      "ocr_backend": null,
+      "qa_overall": "pass"
+    }
+  ]
+}
